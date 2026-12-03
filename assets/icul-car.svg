@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="t d">
+<title id="t">Icul Car Auto Solution</title><desc id="d">Ilustrasi mobil dan simbol inspeksi kendaraan.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eaf0ff"/><stop offset="1" stop-color="#c9d8ff"/></linearGradient></defs>
+<rect width="640" height="420" fill="url(#bg)"/><circle cx="510" cy="90" r="75" fill="#fff" opacity=".5"/><path d="M0 330 Q170 285 320 330 T640 320 V420 H0Z" fill="#b5c9f5"/>
+<g transform="translate(88 150)"><path d="M38 105 67 54q10-18 32-18h177q21 0 34 18l37 51 35 14v72H12v-70z" fill="#10284e"/><path d="m91 53 21-1h68v48H64zM194 52h75q13 0 22 14l25 34H194z" fill="#8eafff"/><path d="M12 125h370v44H12z" fill="#4778e6"/><circle cx="89" cy="171" r="35" fill="#142747"/><circle cx="89" cy="171" r="16" fill="#dce6ff"/><circle cx="304" cy="171" r="35" fill="#142747"/><circle cx="304" cy="171" r="16" fill="#dce6ff"/><rect x="34" y="118" width="45" height="9" rx="4" fill="#dce6ff"/></g>
+<g transform="translate(445 70)"><circle cx="48" cy="48" r="42" fill="#fff" stroke="#4778e6" stroke-width="9"/><path d="m78 80 40 40" stroke="#4778e6" stroke-width="14" stroke-linecap="round"/><path d="m29 49 13 13 26-30" fill="none" stroke="#36a985" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="320" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#142747" letter-spacing="3">ICUL CAR AUTO SOLUTION</text></svg>

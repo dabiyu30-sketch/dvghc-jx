@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="t d">
+<title id="t">School presentation</title><desc id="d">Ilustrasi layar presentasi dengan grafik dan catatan.</desc>
+<rect width="640" height="420" fill="#edf2ff"/><circle cx="80" cy="70" r="95" fill="#dce6ff"/><circle cx="565" cy="350" r="120" fill="#d5e1ff"/>
+<rect x="88" y="70" width="465" height="270" rx="20" fill="#102747"/><rect x="105" y="88" width="431" height="233" rx="10" fill="#fff"/>
+<rect x="130" y="116" width="190" height="18" rx="9" fill="#4778e6"/><rect x="130" y="148" width="270" height="9" rx="4" fill="#d8e1f2"/><rect x="130" y="166" width="220" height="9" rx="4" fill="#e6ebf5"/>
+<path d="M145 278V220h45v58M210 278v-82h45v82M275 278v-115h45v115M340 278v-65h45v65" fill="#8eafff"/><path d="M145 278h245" stroke="#102747" stroke-width="4"/>
+<path d="M280 340v24m-75 0h150" stroke="#102747" stroke-width="12" stroke-linecap="round"/>
+<circle cx="460" cy="185" r="36" fill="#dce6ff"/><path d="m444 185 11 11 22-25" fill="none" stroke="#4778e6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="400" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#142747" letter-spacing="3">LEARN · PRESENT · SHARE</text></svg>
